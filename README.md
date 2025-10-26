@@ -14,12 +14,6 @@ It helps to understand trends in agriculture, such as which crops grow the most 
 
 📉 Matplotlib, Seaborn
 
-## ▶️ How to Run
-
-📂 Open Crop Production Analysis.ipynb in Jupyter Notebook.
-
-⚡ Run the cells step by step to see the analysis and graphs.
-
 ## 🔍 What You’ll See
 
 🧹 Data cleaning and preparation
